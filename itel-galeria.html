@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria — ITEL Instituto de Telecomunicações de Angola</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" type="text/css" href="./CSS/style_galeria.css">
+
+</head>
+<body>
+
+<!-- ======================================================
+     FILTER RADIO INPUTS (must be before everything for CSS sibling selector)
+====================================================== -->
+<input type="radio" name="filter" id="f-all"       checked>
+<input type="radio" name="filter" id="f-iena"      >
+<input type="radio" name="filter" id="f-angola"    >
+<input type="radio" name="filter" id="f-taag"      >
+<input type="radio" name="filter" id="f-hackathon" >
+<input type="radio" name="filter" id="f-gala"      >
+
+<!-- ======================================================
+     NAV
+====================================================== -->
+<nav>
+  <div class="nav-inner">
+    <a href="https://www.itel.gov.ao" class="nav-logo">
+      <img src="https://www.itel.gov.ao/assets/img/core-img/logo.png" alt="ITEL">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="itel-noticias.html">Noticias</a></li>
+      <li><a href="itel-galeria.html" class="active">Galeria</a></li>
+      <li><a href="index.html#contactos">Contactos</a></li>
+    </ul>
+    <a href="index.html" class="nav-back">
+      <i class="fa-solid fa-arrow-left"></i> Voltar ao site
+    </a>
+  </div>
+</nav>
+
+<!-- ======================================================
+     FILTER BAR
+====================================================== -->
+<div class="filter-bar">
+  <div class="filter-inner">
+    <label for="f-all"       class="filter-btn">Todos</label>
+    <label for="f-iena"      class="filter-btn">IENA 2025</label>
+    <label for="f-angola"    class="filter-btn">Transformação Digital</label>
+    <label for="f-taag"      class="filter-btn">Graduados TAAG</label>
+    <label for="f-hackathon" class="filter-btn">Hackathon</label>
+    <label for="f-gala"      class="filter-btn">Gala da Educação</label>
+  </div>
+</div>
+
+<!-- ======================================================
+     HERO
+====================================================== -->
+<header class="hero">
+  <div class="hero-collage">
+    <div class="span2">
+      <img src="https://www.itel.gov.ao/uploads/atualidade/images/lmwiEYw4lUzxKN4H0NYMgpub2SO172lWWVQl0Sit.jpg" alt="">
+    </div>
+    <div><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b6630195fb.jpg" alt=""></div>
+    <div><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597d976e.jpg" alt=""></div>
+    <div><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebd742.jpg" alt=""></div>
+    <div><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271b3ae.jpg" alt=""></div>
+    <div><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260d05f.jpg" alt=""></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Banco de Fotografias</div>
+    <h1>Galeria<br><em>ITEL</em></h1>
+    <div class="hero-meta">
+      <span><i class="fa-solid fa-images"></i> 35+ Fotografias</span>
+      <span><i class="fa-solid fa-folder-open"></i> 5 Álbuns</span>
+      <span><i class="fa-solid fa-calendar"></i> 2025</span>
+    </div>
+  </div>
+</header>
+
+<!-- ======================================================
+     STATS BAR
+====================================================== -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div>
+      <div class="stat-num">6<span></span></div>
+      <div class="stat-label">Medalhas IENA 2025</div>
+    </div>
+    <div>
+      <div class="stat-num">10<span>+</span></div>
+      <div class="stat-label">Graduados TAAG</div>
+    </div>
+    <div>
+      <div class="stat-num">5</div>
+      <div class="stat-label">Eventos Registados</div>
+    </div>
+    <div>
+      <div class="stat-num">20<span>+</span></div>
+      <div class="stat-label">Anos de História</div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================
+     GALLERY BODY
+====================================================== -->
+<div class="gallery-body">
+<div class="gallery-section">
+
+  <!-- ─── ÁLBUM 1: IENA 2025 ─── -->
+  <div class="album-header">
+    <div class="album-header-left">
+      <div class="album-tag">Novembro 2025</div>
+      <div class="album-title">ITEL na IENA 2025 — Nuremberg</div>
+    </div>
+    <div class="album-count">8 fotografias</div>
+  </div>
+
+  <div class="mosaic-a">
+
+    <a class="tile" href="#lb-01">
+      <img src="https://www.itel.gov.ao/uploads/atualidade/images/lmwiEYw4lUzxKN4H0NYMgpub2SO172lWWVQl0Sit.jpg"
+           alt="ITEL IENA 2025 — Destaque">
+      <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      <div class="tile-caption"><p>ITEL representa Angola na IENA 2025</p></div>
+    </a>
+
+    <a class="tile" href="#lb-02">
+      <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33c9dd.jpg" alt="">
+      <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+    </a>
+
+    <a class="tile" href="#lb-03">
+      <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33d193.jpg" alt="">
+      <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+    </a>
+
+    <a class="tile" href="#lb-04">
+      <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33d754.jpg" alt="">
+      <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+    </a>
+
+    <a class="tile" href="#lb-05">
+      <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33dcd2.jpg" alt="">
+      <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+    </a>
+
+  </div>
+
+  <!-- ─── ÁLBUM 2: Angola Transformação Digital ─── -->
+  <div class="album-gap">
+    <div class="album-header">
+      <div class="album-header-left">
+        <div class="album-tag">Outubro 2025</div>
+        <div class="album-title">Angola Acelera a Transformação Digital</div>
+      </div>
+      <div class="album-count">7 fotografias</div>
+    </div>
+
+    <div class="mosaic-b">
+      <a class="tile" href="#lb-06">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260d05f.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+        <div class="tile-caption"><p>Transformação Digital em África</p></div>
+      </a>
+      <a class="tile" href="#lb-07">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260d660.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-08">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260db37.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-09">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260df64.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-10">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260e313.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ─── ÁLBUM 3: IENA — Primeira participação ─── -->
+  <div class="album-gap">
+    <div class="album-header">
+      <div class="album-header-left">
+        <div class="album-tag">Outubro — Novembro 2025</div>
+        <div class="album-title">Preparação para a IENA — Delegação ITEL</div>
+      </div>
+      <div class="album-count">3 fotografias</div>
+    </div>
+
+    <div class="mosaic-e">
+      <a class="tile" href="#lb-11">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b6630195fb.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+        <div class="tile-caption"><p>Delegação ITEL rumo à Alemanha</p></div>
+      </a>
+      <a class="tile" href="#lb-12">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b663019b84.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-13">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b66301a227.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <!-- placeholder tile to fill 4th slot -->
+      <div class="tile" style="background: rgba(255,255,255,.03); display:flex; align-items:center; justify-content:center;">
+        <i class="fa-solid fa-images" style="font-size:2.5rem; color:rgba(255,255,255,.07);"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── ÁLBUM 4: Graduados TAAG ─── -->
+  <div class="album-gap">
+    <div class="album-header">
+      <div class="album-header-left">
+        <div class="album-tag">Outubro 2025</div>
+        <div class="album-title">10 Graduados Contratados pela TAAG</div>
+      </div>
+      <div class="album-count">3 fotografias</div>
+    </div>
+
+    <div class="mosaic-c">
+      <a class="tile" href="#lb-14">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597d976e.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+        <div class="tile-caption"><p>Formandos do ITEL integram a TAAG</p></div>
+      </a>
+      <a class="tile" href="#lb-15">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597d9eef.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-16">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597da26c.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <!-- filler -->
+      <div class="tile" style="background:rgba(255,255,255,.03);"></div>
+    </div>
+  </div>
+
+  <!-- ─── ÁLBUM 5: Hackathon ─── -->
+  <div class="album-gap">
+    <div class="album-header">
+      <div class="album-header-left">
+        <div class="album-tag">Novembro 2025</div>
+        <div class="album-title">Hackathon — Semana Global do Empreendedorismo</div>
+      </div>
+      <div class="album-count">10 fotografias</div>
+    </div>
+
+    <div class="mosaic-d">
+      <a class="tile" href="#lb-17">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebd742.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+        <div class="tile-caption"><p>Hackathon no ITEL — Inovação em ação</p></div>
+      </a>
+      <a class="tile" href="#lb-18">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebdef5.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-19">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebe3d9.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-20">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebea58.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-21">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebef5e.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+    </div>
+
+    <!-- second row of hackathon -->
+    <div class="mosaic-b" style="margin-top:6px;">
+      <a class="tile" href="#lb-22">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebf4a7.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-23">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebfa54.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-24">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebff35.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-25">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bec0470.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-26">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bec0af8.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ─── ÁLBUM 6: Gala da Educação ─── -->
+  <div class="album-gap">
+    <div class="album-header">
+      <div class="album-header-left">
+        <div class="album-tag">Novembro 2025</div>
+        <div class="album-title">Gala da Educação — Ministério da Educação</div>
+      </div>
+      <div class="album-count">13 fotografias</div>
+    </div>
+
+    <div class="mosaic-a">
+      <a class="tile" href="#lb-27">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271b3ae.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+        <div class="tile-caption"><p>ITEL na Gala da Educação 2025</p></div>
+      </a>
+      <a class="tile" href="#lb-28">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271bd84.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-29">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271c26d.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-30">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271c87c.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-31">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271cc7c.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+    </div>
+
+    <div class="mosaic-b" style="margin-top:6px;">
+      <a class="tile" href="#lb-32">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271d118.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-33">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271d67f.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-34">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271dac5.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-35">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271ded6.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+      <a class="tile" href="#lb-36">
+        <img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271e2d9.jpg" alt="">
+        <div class="tile-zoom"><i class="fa-solid fa-expand"></i></div>
+      </a>
+    </div>
+
+  </div><!-- end album 6 -->
+
+</div><!-- gallery-section -->
+</div><!-- gallery-body -->
+
+
+<!-- ======================================================
+     LIGHTBOXES (pure CSS :target)
+====================================================== -->
+
+<!-- lb-01 -->
+<div class="lightbox" id="lb-01">
+  <div class="lightbox-inner">
+    <a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a>
+    <img src="https://www.itel.gov.ao/uploads/atualidade/images/lmwiEYw4lUzxKN4H0NYMgpub2SO172lWWVQl0Sit.jpg" alt="ITEL IENA 2025">
+    <div class="lightbox-caption">ITEL Brilha na IENA 2025 com Seis Medalhas Internacionais — Nuremberga, Alemanha</div>
+  </div>
+</div>
+<div class="lightbox" id="lb-02"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33c9dd.jpg" alt=""><div class="lightbox-caption">Delegação ITEL — IENA 2025</div></div></div>
+<div class="lightbox" id="lb-03"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33d193.jpg" alt=""><div class="lightbox-caption">Inovações apresentadas — IENA 2025</div></div></div>
+<div class="lightbox" id="lb-04"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33d754.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-05"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451539_692b64d33dcd2.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-06"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260d05f.jpg" alt=""><div class="lightbox-caption">Angola Acelera a Transformação Digital em África — Outubro 2025</div></div></div>
+<div class="lightbox" id="lb-07"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260d660.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-08"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260db37.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-09"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260df64.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-10"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764452134_692b67260e313.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-11"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b6630195fb.jpg" alt=""><div class="lightbox-caption">Preparação da delegação ITEL para a IENA 2025</div></div></div>
+<div class="lightbox" id="lb-12"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b663019b84.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-13"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451888_692b66301a227.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-14"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597d976e.jpg" alt=""><div class="lightbox-caption">Dez estudantes do ITEL contratados pela TAAG como Técnicos de Manutenção Aeronáutica</div></div></div>
+<div class="lightbox" id="lb-15"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597d9eef.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-16"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451735_692b6597da26c.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-17"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebd742.jpg" alt=""><div class="lightbox-caption">Hackathon da Semana Global do Empreendedorismo no ITEL — Novembro 2025</div></div></div>
+<div class="lightbox" id="lb-18"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebdef5.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-19"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebe3d9.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-20"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebea58.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-21"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebef5e.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-22"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebf4a7.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-23"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebfa54.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-24"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bebff35.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-25"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bec0470.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-26"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764451006_692b62bec0af8.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-27"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271b3ae.jpg" alt=""><div class="lightbox-caption">ITEL marca presença na Gala da Educação promovida pelo Ministério da Educação — Novembro 2025</div></div></div>
+<div class="lightbox" id="lb-28"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271bd84.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-29"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271c26d.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-30"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271c87c.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-31"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271cc7c.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-32"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271d118.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-33"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271d67f.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-34"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271dac5.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-35"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271ded6.jpg" alt=""></div></div>
+<div class="lightbox" id="lb-36"><div class="lightbox-inner"><a href="#" class="lightbox-close"><i class="fa-solid fa-xmark"></i></a><img src="https://www.itel.gov.ao/uploads/atualidade/images/1764450599_692b61271e2d9.jpg" alt=""></div></div>
+
+
+<!-- ======================================================
+     FOOTER
+====================================================== -->
+<footer class="footer">
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <img src="https://www.itel.gov.ao/assets/img/core-img/logo.png" alt="ITEL">
+      <p>Formando profissionais de excelência em telecomunicações, informática e electrónica desde 2001.</p>
+      <div class="social-row">
+        <a href="https://www.facebook.com/institutodetelecomunicacoes.Itel/" target="_blank" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/itel_angola/" target="_blank" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Instituição</h4>
+      <ul>
+        <li><a href="index.html#sobre"><i class="fa-solid fa-chevron-right"></i> Sobre o ITEL</a></li>
+        <li><a href="index.html#diretores"><i class="fa-solid fa-chevron-right"></i> Direção</a></li>
+        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Missão e Visão</a></li>
+        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Instalações</a></li>
+        <li><a href="index.html#parceiros"><i class="fa-solid fa-chevron-right"></i> Parceiros</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Formação</h4>
+      <ul>
+        <li><a href="index.html#cursos"><i class="fa-solid fa-chevron-right"></i> Cursos Técnicos</a></li>
+        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Inscrições 2025/26</a></li>
+        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Admissão</a></li>
+        <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Portal do Aluno</a></li>
+        <li><a href="itel-noticias.html"><i class="fa-solid fa-chevron-right"></i> Atualidade</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Links Rápidos</h4>
+      <div class="footer-quick-links">
+        <a href="https://fititel.ao/" target="_blank" class="quick-link">FITITEL 2025 <i class="fa-solid fa-external-link-alt"></i></a>
+        <a href="#" class="quick-link">Portal do Aluno <i class="fa-solid fa-external-link-alt"></i></a>
+        <a href="https://www.itel.gov.ao/comentario" target="_blank" class="quick-link">Elogios e Sugestões <i class="fa-solid fa-external-link-alt"></i></a>
+        <a href="https://www.itel.gov.ao" target="_blank" class="quick-link">Site Oficial <i class="fa-solid fa-external-link-alt"></i></a>
+        <a href="index.html#contactos" class="quick-link">Fale Connosco <i class="fa-solid fa-external-link-alt"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div>© 2026 ITEL — Instituto de Telecomunicações de Angola. Todos os direitos reservados.</div>
+    <div style="display:flex; gap:1.5rem">
+      <a href="https://www.itel.gov.ao/termos_de_uso" target="_blank">Termos de Uso</a>
+      <a href="https://www.itel.gov.ao/privacidade" target="_blank">Privacidade</a>
+    </div>
+    <div>Luanda • Angola &nbsp;·&nbsp; Desenvolvido com ❤️ para Angola</div>
+  </div>
+</footer>
+
+</body>
+</html>
